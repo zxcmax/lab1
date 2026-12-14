@@ -1,0 +1,10 @@
+/target/
+/.idea/
+*.iml
+*.class
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+~$*
+/Отчёт_1_Рачеев.pdf
